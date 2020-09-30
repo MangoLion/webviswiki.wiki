@@ -9,7 +9,7 @@
     - Perspective/Orthographic: change the current camera type
     - New Dataset: add a new parent dataset file to the Directory
     - New Task: add a new task to the currently selected file
-    - [Here is more information on how dataset and tasks work](DatasetsandTasks.md)
+    - [[Here is more information on how dataset and tasks work|DatasetsandTasks.md]
 - Directory:
     - This section contains the main interaction options for the client, a directory tree containing all of the datasets (and the results from performing tasks).
     - The checkbox to the left of the items indicate if the item is being rendered in the Rendering panel (#4)

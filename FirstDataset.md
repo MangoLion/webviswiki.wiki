@@ -19,3 +19,4 @@ Once you select the file, wait for it to be loaded, and if nessesary, submitted 
 
 Once the file is successfully loaded, you will be able to see the rendered bounding box (and other rendering features if available).
 
+Now that you've setup your first dataset, its time to [[create your first task|CreateTask]]
