@@ -6,4 +6,4 @@ Welcome to the MWV! This is a web service/application designed to easily integra
 - [[The Basic User Interface|UserInterface]]
 - [[Setting Up Your First Dataset|FirstDataset.md]]
 - [[Creating a Task|CreateTask.md]]
-- [[Reporting a bug|ReportBug.md]]
+- [[Reporting a bug|Reporting a bug.md]]
